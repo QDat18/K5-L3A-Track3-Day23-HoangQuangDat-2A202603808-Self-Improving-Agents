@@ -1,8 +1,11 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Agent v0 qua test cong khai nhung bo sot kiem tra bien khi items rong hoac size/window <= 0 trong cac tac vu chunk va moving_average.",
+  "lesson": "Check empty inputs and nonpositive size or window boundaries before slicing, and raise ValueError when the contract rejects them.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0"
+  ],
+  "predicted_delta_pp": 15,
+  "predicted_token_change_pct": 8
 }
